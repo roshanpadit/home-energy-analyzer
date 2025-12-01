@@ -6,7 +6,7 @@ from datetime import datetime
 def load_energy_data(csv_path):
     """
     Load energy data from a CSV file.
-
+    yeah chota data hi rehan chaiye 
     Expected columns:
         date        -> string, e.g. '2025-11-01'
         energy_kwh  -> float, daily energy in kWh
@@ -21,7 +21,7 @@ def load_energy_data(csv_path):
                 energy = float(row["energy_kwh"])
                 records.append({"date": date_obj, "energy_kwh": energy})
             except (ValueError, KeyError):
-                # Skip invalid rows
+                # Skip invalid rows (jaddu)
                 continue
 
     return records
